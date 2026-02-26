@@ -1,4 +1,4 @@
 {
-  "api_url": "http://acscor.com/demos/inc/check.php",
+  "api_url": "http://localhost/demos/inc/check.php",
   "app_id": "1"
 }
