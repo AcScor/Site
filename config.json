@@ -1,4 +1,8 @@
 {
   "api_url": "http://localhost/demos/inc/check.php",
-  "app_id": "1"
+  "app_id": "1",
+  "maintenance": true,
+  "maintenance_msg": "Sunucularımızda API bakımı yapılmaktadır. Lütfen 2 saat sonra tekrar deneyin.",
+  "latest_version": "1.0",
+  "update_url": ""
 }
